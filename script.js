@@ -66,7 +66,7 @@ document.addEventListener('DOMContentLoaded', () => {
     'Integration Technical Consultant',
     'TIBCO Developer',
     'Data Integration Engineer',
-    'AWS Cloud Integration'
+    'Personal Integration Projects'
   ];
   
   let titleIndex = 0;
