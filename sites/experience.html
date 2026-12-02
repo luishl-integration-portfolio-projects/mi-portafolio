@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Experience - Luis Hernandez</title>
+  <meta name="description"
+    content="Professional experience as a MuleSoft and TIBCO integration developer across enterprise clients, cloud platforms, and telecom systems.">
+
+  <!-- CSS Link -->
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2300F2FE'><path d='M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z'/></svg>">
+</head>
+
+<body>
+
+  <!-- ==========================================================================
+       HEADER & NAVIGATION
+       ========================================================================== -->
+  <header>
+    <div class="container nav-container">
+      <a href="../index.html" class="logo" id="logo-link">
+        Luis Hernandez<span class="logo-suffix"> Hybrid Integration Engineer</span>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="nav-links" id="nav-links">
+        <a href="../index.html" class="nav-item" id="nav-home">Home</a>
+        <a href="about.html" class="nav-item" id="nav-about">About</a>
+        <a href="cloud-project.html" class="nav-item" id="nav-cloud-project">Cloud Project</a>
+        <a href="experience.html" class="nav-item active" id="nav-projects">Experience</a>
+        <a href="certificates.html" class="nav-item" id="nav-credentials">Certifications</a>
+        <a href="contact.html" class="nav-item" id="nav-contact">Contact</a>
+      </nav>
+
+      <!-- Actions (Theme Toggle & Connect) -->
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle visual mode">
+          <!-- Moon Icon -->
+          <svg class="moon-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M12.3 22h-.1c-5.5-.1-10-4.6-10-10.1 0-4.9 3.5-9 8.2-9.8.5-.1 1 .3.9.8-.1.5-.6.8-1.1.7-3.7.6-6.4 3.8-6.4 7.6 0 4.2 3.5 7.7 7.7 7.7 3.3 0 6.2-2.1 7.2-5.2.2-.5.7-.7 1.2-.5.5.2.7.7.5 1.2-.9 3.2-4 5.3-7.5 5.3-1.6 0-1 .1-1 .1z" />
+          </svg>
+          <!-- Sun Icon -->
+          <svg class="sun-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M12 7c-2.8 0-5 2.2-5 5s2.2 5 5 5 5-2.2 5-5-2.2-5-5-5zm0 8c-1.7 0-3-1.3-3-3s1.3-3 3-3 3 1.3 3 3-1.3 3-3 3zm0-10c.6 0 1-.4 1-1V3c0-.6-.4-1-1-1s-1 .4-1 1v1c0 .6.4 1 1 1zm0 14c-.6 0-1 .4-1 1v1c0 .6.4 1 1 1s1-.4 1-1v-1c0-.6-.4-1-1-1zm-7-7c0-.6-.4-1-1-1H3c-.6 0-1 .4-1 1s.4 1 1 1h1c.6 0 1-.4 1-1zm14 0c0-.6-.4-1-1-1h-1c-.6 0-1 .4-1 1s.4 1 1 1h1c.6 0 1-.4 1-1zM5.6 5.6c.4.4 1 .4 1.4 0s.4-1 0-1.4l-.7-.7c-.4-.4-1-.4-1.4 0s-.4 1 0 1.4l.7.7zm11.4 11.4c.4.4 1 .4 1.4 0s.4-1 0-1.4l-.7-.7c-.4-.4-1-.4-1.4 0s-.4 1 0 1.4l.7.7zm-11.4 0l-.7.7c-.4.4-.4 1 0 1.4.2.2.5.3.7.3s.5-.1.7-.3l.7-.7c.4-.4.4-1 0-1.4s-1-.4-1.4 0zm11.4-11.4l-.7.7c-.4.4-.4 1 0 1.4.2.2.5.3.7.3s.5-.1.7-.3l.7-.7c.4-.4.4-1 0-1.4s-1-.4-1.4 0z" />
+          </svg>
+        </button>
+
+        <a href="contact.html" class="sec-btn mono sec-btn-sm" id="connect-btn">CONNECT</a>
+
+        <div class="menu-btn" id="menu-btn" aria-label="Open navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <!-- ==========================================================================
+         PROJECTS / DATA PIPELINES SECTION
+         ========================================================================== -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Professional Experience</h2>
+        </div>
+
+        <!-- Filter buttons -->
+        <div class="projects-filter">
+          <button class="filter-btn active" data-filter="all" id="filter-all">All Experience</button>
+          <button class="filter-btn" data-filter="mulesoft" id="filter-mulesoft">MuleSoft Integrations</button>
+          <button class="filter-btn" data-filter="tibco" id="filter-tibco">TIBCO Integrations</button>
+          <button class="filter-btn" data-filter="training" id="filter-training">Training</button>
+        </div>
+
+        <!-- Grid of Project Cards -->
+        <div class="projects-grid">
+
+          <!-- Card 1: Omega CRM (MuleSoft Technical Consultant) -->
+          <div class="project-card" data-category="mulesoft">
+            <div class="project-card-content">
+              <div class="project-title-row">
+                <h3 class="project-title">MuleSoft Technical Consultant</h3>
+                <span class="mono project-date">JUL 2025 - PRESENT</span>
+              </div>
+              <h4 class="project-company">
+                Omega CRM, A Merkle Company — Salamanca, Spain · Remote
+              </h4>
+              <p class="project-desc">
+                Leading MuleSoft integration delivery across multiple enterprise clients, designing API-led architectures and ETL pipelines spanning legacy systems (AS400), cloud platforms (Workday, Power BI, Salesforce), and database integration (Oracle).
+              </p>
+
+              <div class="project-detail-list">
+
+                <div class="project-detail-item">
+                  <span class="project-detail-title">Línea Directa (LDA) — Event-Driven Integration:</span>
+                  <span class="project-detail-text">Designing MuleSoft integrations that connect Apache Kafka, Salesforce, and HTTP endpoints, enabling reliable event-driven data exchange across the LDA ecosystem. Leveraging MuleSoft Vibes as an agentic IDE to streamline development and accelerate delivery.</span>
+                </div>
+
+                <div class="project-detail-item">
+                  <span class="project-detail-title">Universitat de Barcelona (UB) — Incident Resolution:</span>
+                  <span class="project-detail-text">Supporting incident resolution for UB's integration landscape, diagnosing issues and helping restore reliable service flow across connected systems.</span>
+                </div>
+
+                <div class="project-detail-item">
+                  <span class="project-detail-title">Kern Pharma — Maintenance &amp; Intelligent Document Processing:</span>
+                  <span class="project-detail-text">Maintaining and correcting MuleSoft integration flows for Kern Pharma, leveraging MuleSoft IDP for image and document text recognition to turn unstructured content into usable data.</span>
+                </div>
+
+                <div class="project-detail-item">
+                  <span class="project-detail-title">Hinojosa Packaging Group — Legacy-to-Cloud Integration:</span>
+                  <span class="project-detail-text">Developed ETL flows between AS400 (JDBC), SAP and Salesforce using Batch Scopes and manual pagination for large datasets. Implemented resilient retry mechanisms with Object Store and automated document processing via SharePoint API with complex DataWeave mapping.</span>
+                </div>
+
+                <div class="project-detail-item">
+                  <span class="project-detail-title">MAXAM — API-Led, Cloud Security &amp; DevOps:</span>
+                  <span class="project-detail-text">Designed API-Led architectures (System &amp; Experience layers) for Oracle Stored Procedures and HTTP endpoints. Managed secure credentials via Azure Key Vault. Managed the full API lifecycle including RAML design and Runtime Manager. Optimized CI/CD workflows with GitHub Actions. Provided technical support for CloudHub 2.0 Private Spaces and network isolation. Engineered batch processes for Workday (REST) and Power BI. Provided technical estimations and architectural scoping.</span>
+                </div>
+
+                <div class="project-detail-item">
+                  <span class="project-detail-title">Ilunion — Security &amp; Cost Optimization:</span>
+                  <span class="project-detail-text">Executed API securitization by migrating Client ID/Secret validation from API Manager into the implementation layer, reducing API Manager licensing overhead costs.</span>
+                </div>
+
+                <div class="project-detail-item">
+                  <span class="project-detail-title">HIPRA — Platform Operations:</span>
+                  <span class="project-detail-text">Maintained mission-critical APIs for Salesforce and Jira Webhooks. Optimized reliability via timeout tuning and performance adjustments. Collaborated on technical scoping and estimations.</span>
+                </div>
+
+              </div>
+
+              <p class="project-desc" style="margin-top: 0.75rem; font-style: italic; color: var(--accent-cyan);">
+                AI-Assisted Development: Leveraged AI tools to accelerate DataWeave mapping and generate automated unit tests, increasing personal delivery speed.
+              </p>
+
+              <div class="project-tech">
+                <span class="project-tech-tag">MuleSoft</span>
+                <span class="project-tech-tag">Apache Kafka</span>
+                <span class="project-tech-tag">HTTP Endpoints</span>
+                <span class="project-tech-tag">MuleSoft Vibes</span>
+                <span class="project-tech-tag">Event-Driven Architecture</span>
+                <span class="project-tech-tag">MuleSoft IDP</span>
+                <span class="project-tech-tag">Intelligent Document Processing</span>
+                <span class="project-tech-tag">Incident Resolution</span>
+                <span class="project-tech-tag">DataWeave 2.0</span>
+                <span class="project-tech-tag">API Manager</span>
+                <span class="project-tech-tag">RAML</span>
+                <span class="project-tech-tag">Azure Key Vault</span>
+                <span class="project-tech-tag">AS400 / JDBC</span>
+                <span class="project-tech-tag">Oracle SQL / PL-SQL</span>
+                <span class="project-tech-tag">SharePoint API</span>
+                <span class="project-tech-tag">Workday REST</span>
+                <span class="project-tech-tag">Salesforce</span>
+                <span class="project-tech-tag">CloudHub 2.0</span>
+                <span class="project-tech-tag">Network Isolation</span>
+                <span class="project-tech-tag">GitHub Actions</span>
+                <span class="project-tech-tag">Object Store</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: VASS (TIBCO Developer - Rates Tower) -->
+          <div class="project-card" data-category="tibco">
+            <div class="project-card-content">
+              <div class="project-title-row">
+                <h3 class="project-title">TIBCO Developer — Rates Trading Desk</h3>
+                <span class="mono project-date">APR 2025 - JUL 2025</span>
+              </div>
+              <h4 class="project-company">
+                VASS — Santander Global Tech (Rates Tower) · Madrid, Spain · Remote
+              </h4>
+              <div class="project-detail-list">
+                <div class="project-detail-item">
+                  <span class="project-detail-title">Business logic &amp; financial mappings:</span>
+                  <span class="project-detail-text">Collaborated with functional teams to refine and update business logic flows in TIBCO BW, focusing on financial data mappings and parameter tuning for the Rates Trading Desk.</span>
+                </div>
+                <div class="project-detail-item">
+                  <span class="project-detail-title">Integration flow support:</span>
+                  <span class="project-detail-text">Provided targeted fixes and updates to existing integration flows, ensuring alignment with changing business requirements.</span>
+                </div>
+                <div class="project-detail-item">
+                  <span class="project-detail-title">Functional-to-technical translation:</span>
+                  <span class="project-detail-text">Acted as a technical point of contact for functional analysts, translating business needs into technical XPath and mapping adjustments.</span>
+                </div>
+              </div>
+              <div class="project-tech">
+                <span class="project-tech-tag">TIBCO BW</span>
+                <span class="project-tech-tag">XPath</span>
+                <span class="project-tech-tag">Financial Services</span>
+                <span class="project-tech-tag">Rates Trading</span>
+                <span class="project-tech-tag">Business Analysis</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: VASS (Developer - Training) -->
+          <div class="project-card" data-category="training">
+            <div class="project-card-content">
+              <div class="project-title-row">
+                <h3 class="project-title">Developer — Upskilling</h3>
+                <span class="mono project-date">MAR 2025</span>
+              </div>
+              <h4 class="project-company">
+                VASS — Internal Training · Madrid, Spain · Remote
+              </h4>
+              <p class="project-desc">
+                Dedicated learning period focused on Java backend development and integration technologies, strengthening the foundation for hybrid MuleSoft and TIBCO delivery.
+              </p>
+              <div class="project-tech">
+                <span class="project-tech-tag">JPA</span>
+                <span class="project-tech-tag">Maven</span>
+                <span class="project-tech-tag">Spring Boot</span>
+                <span class="project-tech-tag">Apache Camel</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4: VASS (MuleSoft Developer - Prosegur) -->
+          <div class="project-card" data-category="mulesoft">
+            <div class="project-card-content">
+              <div class="project-title-row">
+                <h3 class="project-title">MuleSoft Developer</h3>
+                <span class="mono project-date">APR 2024 - FEB 2025</span>
+              </div>
+              <h4 class="project-company">
+                VASS — Prosegur Alarmas · Madrid, Spain · Remote
+              </h4>
+              <div class="project-detail-list">
+                <div class="project-detail-item">
+                  <span class="project-detail-title">Flow development &amp; refactoring:</span>
+                  <span class="project-detail-text">Developed and refactored integration flows in Anypoint Studio, including RAML updates and configuration management across environments.</span>
+                </div>
+                <div class="project-detail-item">
+                  <span class="project-detail-title">Security &amp; configuration:</span>
+                  <span class="project-detail-text">Managed secure connectivity via OAuth 2.0 and updated environment properties in Runtime Manager.</span>
+                </div>
+                <div class="project-detail-item">
+                  <span class="project-detail-title">Performance &amp; reliability:</span>
+                  <span class="project-detail-text">Implemented Parallel For-Each scopes to improve data processing efficiency in high-traffic environments. Applied On-Error-Propagate and On-Error-Continue strategies with specific error mappings for reliable integration flows.</span>
+                </div>
+                <div class="project-detail-item">
+                  <span class="project-detail-title">Salesforce synchronization:</span>
+                  <span class="project-detail-text">Executed Salesforce operations using RequestComposite and Apex entities for complex data synchronization.</span>
+                </div>
+                <div class="project-detail-item">
+                  <span class="project-detail-title">Monitoring &amp; messaging:</span>
+                  <span class="project-detail-text">Monitored system traffic and logs using Kibana, Azure Log Analytics, and Axway API Manager. Managed RabbitMQ queues.</span>
+                </div>
+              </div>
+              <div class="project-tech">
+                <span class="project-tech-tag">MuleSoft</span>
+                <span class="project-tech-tag">Anypoint Studio</span>
+                <span class="project-tech-tag">RAML</span>
+                <span class="project-tech-tag">DataWeave 2.0</span>
+                <span class="project-tech-tag">OAuth 2.0</span>
+                <span class="project-tech-tag">Runtime Manager</span>
+                <span class="project-tech-tag">Salesforce</span>
+                <span class="project-tech-tag">PostgreSQL / Oracle</span>
+                <span class="project-tech-tag">RabbitMQ</span>
+                <span class="project-tech-tag">Kibana</span>
+                <span class="project-tech-tag">Azure Log Analytics</span>
+                <span class="project-tech-tag">Axway API Manager</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5: VASS (TIBCO Developer - eFX Tower) -->
+          <div class="project-card" data-category="tibco">
+            <div class="project-card-content">
+              <div class="project-title-row">
+                <h3 class="project-title">TIBCO Developer — eFX Tower</h3>
+                <span class="mono project-date">MAY 2023 - APR 2024</span>
+              </div>
+              <h4 class="project-company">
+                VASS — Santander Global Tech (eFX Tower) · Madrid, Spain · Remote
+              </h4>
+              <div class="project-detail-list">
+                <div class="project-detail-item">
+                  <span class="project-detail-title">External system integration:</span>
+                  <span class="project-detail-text">Developed business logic flows in TIBCO Designer to integrate external systems via FTP and TIBCO EMS messaging queues.</span>
+                </div>
+                <div class="project-detail-item">
+                  <span class="project-detail-title">REST, EMS &amp; OpenShift:</span>
+                  <span class="project-detail-text">Built integration flows using TIBCO BW Container Edition (BWCE), connecting REST endpoints with EMS servers and managing OpenShift deployments.</span>
+                </div>
+                <div class="project-detail-item">
+                  <span class="project-detail-title">High-criticality eFX transactions:</span>
+                  <span class="project-detail-text">Modified XPath mappings and dynamic parameters, implementing error-handling mechanisms for high-criticality Electronic Foreign Exchange (eFX) transactions.</span>
+                </div>
+                <div class="project-detail-item">
+                  <span class="project-detail-title">Messaging infrastructure:</span>
+                  <span class="project-detail-text">Managed queues, topics, and filters via GEMS, and monitored traces with Kibana.</span>
+                </div>
+                <div class="project-detail-item">
+                  <span class="project-detail-title">Version control &amp; deployment:</span>
+                  <span class="project-detail-text">Managed version control with Git/GitHub and supported deployment processes using Jenkins and TIBCO Administrator.</span>
+                </div>
+              </div>
+              <div class="project-tech">
+                <span class="project-tech-tag">TIBCO BW 5</span>
+                <span class="project-tech-tag">TIBCO BWCE</span>
+                <span class="project-tech-tag">TIBCO EMS</span>
+                <span class="project-tech-tag">TIBCO Administrator</span>
+                <span class="project-tech-tag">GEMS</span>
+                <span class="project-tech-tag">REST</span>
+                <span class="project-tech-tag">XPath</span>
+                <span class="project-tech-tag">OpenShift</span>
+                <span class="project-tech-tag">Kibana</span>
+                <span class="project-tech-tag">Git / GitHub</span>
+                <span class="project-tech-tag">Jenkins</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6: Viewnext (TIBCO Developer - Vodafone) -->
+          <div class="project-card" data-category="tibco">
+            <div class="project-card-content">
+              <div class="project-title-row">
+                <h3 class="project-title">TIBCO Developer</h3>
+                <span class="mono project-date">JAN 2021 - MAY 2023</span>
+              </div>
+              <h4 class="project-company">
+                Viewnext — Vodafone · Aldeatejada, Spain · Hybrid
+              </h4>
+              <p class="project-desc">
+                Progressed from dual vocational training and a one-year internship into a full-time TIBCO integration role for Vodafone.
+              </p>
+              <div class="project-detail-list">
+                <div class="project-detail-item">
+                  <span class="project-detail-title">Full-time TIBCO Developer (JUN 2022 - MAY 2023):</span>
+                  <span class="project-detail-text">Created and maintained integration flows using TIBCO BW 5.x and TIBCO IM, connecting systems via REST and TIBCO Rendezvous (RV). Developed business logic and automation scripts using Visual Basic and Bash to improve system performance and reliability. Conducted end-to-end integration testing using SoapUI and Postman, ensuring the accuracy of complex data flows.</span>
+                </div>
+                <div class="project-detail-item">
+                  <span class="project-detail-title">TIBCO Developer Internship (JUN 2021 - JUN 2022):</span>
+                  <span class="project-detail-text">One-year integration internship within the Viewnext TIBCO team, building hands-on experience with enterprise integration flows and testing.</span>
+                </div>
+                <div class="project-detail-item">
+                  <span class="project-detail-title">TIBCO Developer — Dual Vocational Training (JAN 2021 - JUN 2021):</span>
+                  <span class="project-detail-text">Dual training placement in TIBCO integration development, combining formal studies with practical team experience.</span>
+                </div>
+              </div>
+              <div class="project-tech">
+                <span class="project-tech-tag">TIBCO BW 5.x</span>
+                <span class="project-tech-tag">TIBCO IM</span>
+                <span class="project-tech-tag">TIBCO Rendezvous (RV)</span>
+                <span class="project-tech-tag">REST</span>
+                <span class="project-tech-tag">Visual Basic</span>
+                <span class="project-tech-tag">Bash</span>
+                <span class="project-tech-tag">SoapUI</span>
+                <span class="project-tech-tag">Postman</span>
+                <span class="project-tech-tag">Integration Testing</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer>
+    <div class="container footer-content">
+      <button class="back-to-top" id="scroll-to-top" aria-label="Return to top of page">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5">
+          <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+      </button>
+      <div class="footer-text mono">
+        &copy; 2026 Luis Hernandez. Built using vanilla JS, semantic structures, and event-driven systems.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Javascript File -->
+  <script src="../script.js"></script>
+</body>
+
+</html>

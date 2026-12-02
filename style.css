@@ -613,6 +613,11 @@ section:nth-of-type(even) {
   background-color: var(--bg-secondary);
 }
 
+/* Standalone pages need extra top spacing below the fixed header */
+.page-content > section {
+  padding-top: 8rem;
+}
+
 .section-header {
   margin-bottom: 3.5rem;
   position: relative;
@@ -897,6 +902,28 @@ section:nth-of-type(even) {
 
 .cloud-project-text p + p {
   margin-top: 1rem;
+}
+
+.cloud-project-skills {
+  width: 100%;
+  max-width: 800px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.cloud-project-skills-title {
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--accent-cyan);
+  margin-bottom: 1rem;
+}
+
+.cloud-project-skills .skill-list {
+  justify-content: center;
 }
 
 .cloud-arch-diagram {
